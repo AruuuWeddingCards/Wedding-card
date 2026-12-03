@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sanskrit Digital Invites | Wedding Invitation Demos</title>
+<meta name="description" content="Browse our digital wedding invitation designs and enquire on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#121a25;--wine:#121a25;--crimson:#FA4100;--gold:#FA4100;--gold2:#ff8a4d;--cream:#ffffff;--wa:#81F002}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--cream);background:radial-gradient(120% 60% at 50% 0%,#1b2635 0,#121a25 45%,#0b1119 100%) fixed;min-height:100vh}
+.wrap{width:min(1180px,100% - 32px);margin:auto}
+header{text-align:center;padding:clamp(36px,7vw,72px) 0 clamp(20px,4vw,36px)}
+.brand{font-family:Montserrat,sans-serif;letter-spacing:.32em;font-size:12px;color:var(--gold2);text-transform:uppercase}
+h1{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(32px,6.4vw,60px);line-height:1.08;letter-spacing:-.01em;margin:14px 0 12px;background:linear-gradient(180deg,#ffffff,#ffffff 45%,#ff7a3d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{max-width:560px;margin:auto;color:#c9d3df;font-size:14.5px;line-height:1.7;opacity:.9}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:22px auto 0;color:var(--gold)}
+.orn i{height:1px;width:70px;background:linear-gradient(90deg,transparent,var(--gold))}.orn i:last-child{transform:scaleX(-1)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:26px 22px;padding:20px 0 70px}
+@media(max-width:560px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}.btn{padding:10px 13px;font-size:12.5px}}
+.card{min-width:0}
+.card{display:flex;flex-direction:column;gap:12px}
+.phone{position:relative;aspect-ratio:9/17;border-radius:26px;padding:6px;background:linear-gradient(145deg,#ff8a4d,#FA4100 55%,#c93400);box-shadow:0 18px 40px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08);cursor:pointer;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.phone:hover{transform:translateY(-6px)}
+.screen{position:relative;width:100%;height:100%;border-radius:21px;overflow:hidden;background:#0b1119;container-type:inline-size}
+.screen iframe{position:absolute;left:0;top:0;width:390px;height:737px;border:0;transform-origin:0 0;transform:scale(calc(100cqw / 390px));pointer-events:none;opacity:0;transition:opacity .6s}
+.screen iframe.on{opacity:1}
+.soon{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:8px;font-family:Montserrat,sans-serif;font-weight:700;font-size:19px;color:var(--gold2);background:repeating-linear-gradient(45deg,#0f1620 0 12px,#162030 12px 24px)}
+.soon.custom{background:radial-gradient(circle at 50% 35%,#1b2635,#0f1620 75%);padding:0 14px}.soon.custom b{font-size:44px}.soon.custom span{font-size:19px;line-height:1.15}
+.soon small{font:500 11px Poppins;letter-spacing:.18em;opacity:.7}
+.tag{position:absolute;left:14px;top:14px;z-index:2;font:700 10px Montserrat;letter-spacing:.14em;background:#81F002;color:#0b1119;padding:5px 9px;border-radius:99px;backdrop-filter:blur(4px)}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:0 4px}
+.meta{flex:1 0 100%;min-width:0}
+.meta b{display:block;font-family:Montserrat,sans-serif;font-size:17px;font-weight:700;color:#ffffff;line-height:1.1}
+.meta span{display:block;font-size:12px;opacity:.75;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.btn{flex:1;border:0;cursor:pointer;font:600 13px Poppins;border-radius:99px;padding:11px 18px;color:#fff;background:linear-gradient(180deg,#ff6a2b,#FA4100);box-shadow:0 6px 16px rgba(250,65,0,.4)}
+.wa{width:42px;height:42px;flex:none;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;background:var(--wa);box-shadow:0 6px 16px rgba(129,240,2,.35);transition:transform .2s}
+.wa:hover{transform:scale(1.08)}.wa svg{width:23px;height:23px;fill:#0b1119}
+.wa.sm{width:34px;height:34px}.wa.sm svg{width:19px;height:19px}
+footer{text-align:center;padding:10px 0 44px;color:#9fb0c3;font-size:12.5px;opacity:.75}
+/* viewer */
+.viewer{position:fixed;inset:0;z-index:50;display:none;background:rgba(8,12,18,.94);backdrop-filter:blur(8px)}
+.viewer.open{display:flex;flex-direction:column;align-items:center}
+.vbar{width:100%;max-width:520px;display:flex;align-items:center;gap:8px;padding:10px 14px;padding-top:max(10px,env(safe-area-inset-top))}
+.vbar .t{flex:1;text-align:center;font-family:Montserrat,sans-serif;font-weight:700;font-size:17px;color:#ffffff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ib{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.06);color:var(--gold2);font-size:20px;cursor:pointer;display:grid;place-items:center;flex:none}
+.ib:disabled{opacity:.3}
+.vframe{flex:1;min-height:0;width:100%;max-width:430px;position:relative;margin:0 auto 0;border-radius:18px 18px 0 0;overflow:hidden;background:#000;box-shadow:0 0 0 2px rgba(250,65,0,.7)}
+.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}
+@media(max-width:520px){.vframe{border-radius:0;box-shadow:none;max-width:none}}
+.vwa{position:absolute;right:14px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:3;width:46px;height:46px;border-radius:50%;border:0;background:var(--wa);display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.45)}
+.vwa svg{width:26px;height:26px;fill:#0b1119}
+.vwa .pulse{position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 0 rgba(129,240,2,.6);animation:pl 2.2s infinite}
+@keyframes pl{to{box-shadow:0 0 0 16px rgba(37,211,102,0)}}
+/* enquiry modal */
+.modal{position:fixed;inset:0;z-index:80;display:none;place-items:center;padding:16px;background:rgba(6,9,14,.8)}
+.modal.open{display:grid}
+.sheet{width:min(420px,100%);background:linear-gradient(180deg,#ffffff,#eef2f7);color:#121a25;border-radius:22px;padding:24px 22px 20px;box-shadow:0 30px 70px rgba(0,0,0,.6);border:1px solid #FA4100}
+.sheet h3{font-family:Montserrat,sans-serif;font-weight:800;font-size:24px;color:var(--crimson);line-height:1.1}
+.sheet p{font-size:13px;margin:6px 0 14px;opacity:.8}
+.sheet .pick{display:inline-block;font:700 12px Montserrat;letter-spacing:.06em;background:#121a25;color:#81F002;padding:5px 11px;border-radius:99px;margin-bottom:12px}
+.sheet label{display:block;font-size:11.5px;font-weight:600;letter-spacing:.06em;margin:10px 0 4px;text-transform:uppercase;color:#5b6b7f}
+.sheet input,.sheet textarea{width:100%;font:400 15px Poppins;padding:11px 13px;border-radius:12px;border:1px solid #cdd6e0;background:#fff;color:#0f1620}
+.sheet input:focus,.sheet textarea:focus{outline:2px solid var(--gold);border-color:transparent}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.send{margin-top:16px;width:100%;display:flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;font:700 15px Poppins;color:#0b1119;background:var(--wa);padding:14px;border-radius:14px;box-shadow:0 8px 20px rgba(129,240,2,.35)}
+.send svg{width:22px;height:22px;fill:#0b1119}
+.cancel{display:block;margin:12px auto 0;background:none;border:0;color:#5b6b7f;font:500 13px Poppins;cursor:pointer;text-decoration:underline}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(30px);opacity:0;z-index:99;background:#ffffff;color:#121a25;padding:12px 18px;border-radius:12px;font-size:13.5px;box-shadow:0 10px 30px rgba(0,0,0,.5);transition:.3s;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translateX(-50%)}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="brand" id="brand"></div>
+  <h1>Digital Wedding Invitations</h1>
+  <p class="sub">Tap any design to see the live invitation, flip through all of them, and message us on WhatsApp when you find the one you love.</p>
+  <div class="orn"><i></i><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 0l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="currentColor"/></svg><i></i></div>
+</header>
+<main class="wrap"><div class="grid" id="grid"></div></main>
+<footer id="foot"></footer>
+
+<div class="viewer" id="viewer" role="dialog" aria-modal="true">
+  <div class="vbar">
+    <button class="ib" id="vclose" aria-label="Close">✕</button>
+    <button class="ib" id="vprev" aria-label="Previous design">‹</button>
+    <div class="t" id="vtitle"></div>
+    <button class="ib" id="vnext" aria-label="Next design">›</button>
+    <a class="ib" id="vopen" target="_blank" rel="noopener" aria-label="Open in new tab" style="text-decoration:none">↗</a>
+  </div>
+  <div class="vframe" id="vframe">
+    <button class="vwa" id="vwa" aria-label="Enquire on WhatsApp"><span class="pulse"></span><svg viewBox="0 0 32 32"><use href="#wa"/></svg></button>
+  </div>
+</div>
+
+<div class="modal" id="modal">
+  <form class="sheet" id="form">
+    <h3>Enquire on WhatsApp</h3>
+    <p>Fill in your details and we will reply on WhatsApp with price, features and timeline.</p>
+    <span class="pick" id="pick"></span>
+    <label for="fn">Your name</label><input id="fn" autocomplete="name" placeholder="e.g. Rahul">
+    <div class="two">
+      <div><label for="fd">Wedding date</label><input id="fd" type="date"></div>
+      <div><label for="fc">City</label><input id="fc" autocomplete="address-level2" placeholder="e.g. Pune"></div>
+    </div>
+    <label for="fm">Additional notes</label><textarea id="fm" rows="2" placeholder="Names on card, language, events, reel link…"></textarea>
+    <button class="send" type="submit"><svg viewBox="0 0 32 32"><use href="#wa"/></svg>Send on WhatsApp</button>
+    <button class="cancel" type="button" id="mcancel">Not now</button>
+  </form>
+</div>
+<div class="toast" id="toast"></div>
+
+<svg width="0" height="0" style="position:absolute"><symbol id="wa" viewBox="0 0 32 32"><path d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.12.55 4.18 1.6 6L4 29l8.12-1.56a12 12 0 0 0 3.92.66h.01C22.7 28.1 28 22.7 28 16.06 28 9.4 22.7 3 16.04 3zm0 22.1c-1.2 0-2.38-.32-3.4-.93l-.25-.15-4.82.93.97-4.7-.16-.26a9.96 9.96 0 0 1-1.52-5.3c0-5.5 4.5-9.97 10.02-9.97 5.5 0 9.97 4.47 9.97 9.97 0 5.52-4.47 10.4-9.9 10.4zm5.5-7.5c-.3-.15-1.78-.88-2.05-.98-.28-.1-.48-.15-.68.15s-.78.98-.95 1.18c-.18.2-.35.22-.65.08-.3-.15-1.28-.47-2.43-1.5-.9-.8-1.5-1.8-1.68-2.1-.18-.3-.02-.47.13-.62.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.65-.93-2.25-.25-.58-.5-.5-.68-.5h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.03-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.1 3.2 5.1 4.5.72.3 1.28.5 1.7.63.72.23 1.37.2 1.88.12.58-.08 1.78-.73 2.03-1.43.25-.7.25-1.3.18-1.43-.08-.13-.28-.2-.58-.35z"/></symbol></svg>
+
+<script>
+/* ================= EDIT THIS PART ================= */
+const BRAND   = 'Sanskrit Digital Invites';   // shown at the top and in messages
+// WhatsApp Business chat link (or just the number with country code)
+const WHATSAPP = 'https://wa.me/916362737691';
+const DEMOS = [
+  { name:'Aditi & Sakshi',       style:'Animated wedding invitation', url:'https://aruuuweddingcards.github.io/Aditi-and-Sakshi/' },
+  { name:'Arun & Amrita',        style:'Animated wedding invitation', url:'https://aruuuweddingcards.github.io/Arun-and-Amrita/' },
+  { name:'Sanskrit Signature',      style:'Animated wedding invitation', url:'https://aruuuweddingcards.github.io/AruuuWeddingCards-/' },
+  { name:'Gajraj & Shrishty',    style:'Royal Rajasthani style',      url:'https://aruuuweddingcards.github.io/Garjraj-Singh-Shrishty-Ranawat/' },
+  { name:'Rahul & Sakshi',       style:'Animated wedding invitation', url:'https://aruuuweddingcards.github.io/Rahul-and-Sakshi/' },
+  { name:'Auravi & Ananya',      style:'Animated wedding invitation', url:'https://aruuuweddingcards.github.io/Auravi-and-Ananya/' },
+  { name:'Your Reel Design',     style:'Send any reel — we recreate it', custom:true, url:'' },
+];
+/* ================================================== */
+
+const $=s=>document.querySelector(s), WA='<svg viewBox="0 0 32 32"><use href="#wa"/></svg>';
+$('#brand').textContent=BRAND; $('#foot').textContent='© '+new Date().getFullYear()+' '+BRAND+' · Custom digital invitations';
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._);t._=setTimeout(()=>t.classList.remove('on'),3200)};
+const ready=d=>!!d.url;
+
+/* cards */
+const grid=$('#grid');
+DEMOS.forEach((d,i)=>{
+  const c=document.createElement('div');c.className='card';
+  c.innerHTML=`<div class="phone" data-i="${i}"><span class="tag">${d.custom?'CUSTOM':'DESIGN '+String(i+1).padStart(2,'0')}</span><div class="screen">${d.custom?'<div class="soon custom"><b>🎬</b><span>Have a reel you love?</span><small>SEND IT · WE RECREATE IT</small></div>':ready(d)?'':'<div class="soon"><span>'+d.name+'</span><small>COMING SOON</small></div>'}</div></div>
+  <div class="row"><div class="meta"><b>${d.name}</b><span>${d.style||'Animated invitation'}</span></div>
+  <button class="btn" ${d.custom?`data-enq="${i}"`:`data-view="${i}"`}>${d.custom?'Send Reel':'View'}</button>
+  <button class="wa sm" data-enq="${i}" aria-label="Enquire about ${d.name} on WhatsApp">${WA}</button></div>`;
+  grid.append(c);
+});
+/* lazy live previews */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const d=DEMOS[e.target.dataset.i];if(!ready(d))return;
+  const f=document.createElement('iframe');f.loading='lazy';f.tabIndex=-1;f.title=d.name+' preview';f.src=d.url;f.onload=()=>f.classList.add('on');e.target.querySelector('.screen').append(f)}),{rootMargin:'300px'});
+document.querySelectorAll('.phone').forEach(p=>io.observe(p));
+grid.addEventListener('click',e=>{
+  const v=e.target.closest('[data-view]'),q=e.target.closest('[data-enq]'),p=e.target.closest('.phone');
+  if(q)return enquire(+q.dataset.enq);
+  if(v||p){const i=+(v?v.dataset.view:p.dataset.i);DEMOS[i].custom?enquire(i):openViewer(i)}
+});
+
+/* viewer */
+let cur=0;const V=$('#viewer');const LAST=DEMOS.reduce((a,d,i)=>d.custom?a:i,0);
+function show(i){cur=i;const d=DEMOS[i];$('#vtitle').textContent=d.name;$('#vprev').disabled=i===0;$('#vnext').disabled=i>=LAST;
+  const o=$('#vopen');d.url?(o.href=d.url,o.style.visibility='visible'):o.style.visibility='hidden';
+  const old=$('#vframe iframe');old&&old.remove();
+  if(ready(d)){const f=document.createElement('iframe');f.src=d.url;f.title=d.name;f.allow='autoplay';$('#vframe').prepend(f)}
+  else{toast(d.name+' link is coming soon')}
+  history.replaceState(null,'','#design-'+(i+1))}
+function openViewer(i){V.classList.add('open');document.body.style.overflow='hidden';show(i)}
+function closeViewer(){V.classList.remove('open');document.body.style.overflow='';const f=$('#vframe iframe');f&&f.remove();history.replaceState(null,'',location.pathname+location.search)}
+$('#vclose').onclick=closeViewer;$('#vprev').onclick=()=>show(cur-1);$('#vnext').onclick=()=>show(cur+1);$('#vwa').onclick=()=>enquire(cur);
+addEventListener('keydown',e=>{if(!V.classList.contains('open')||$('#modal').classList.contains('open'))return;if(e.key==='Escape')closeViewer();if(e.key==='ArrowLeft'&&cur>0)show(cur-1);if(e.key==='ArrowRight'&&cur<LAST)show(cur+1)});
+const m=location.hash.match(/design-(\d+)/);if(m&&DEMOS[m[1]-1])openViewer(m[1]-1);
+
+/* enquiry */
+let enqI=0;const M=$('#modal');
+function enquire(i){enqI=i;$('#pick').textContent=DEMOS[i].name;M.classList.add('open')}
+$('#mcancel').onclick=()=>M.classList.remove('open');M.addEventListener('click',e=>{if(e.target===M)M.classList.remove('open')});
+function waLink(text){
+  const w=String(WHATSAPP).trim();
+  if(/^https?:/i.test(w)){return w+(w.includes('?')?'&':'?')+'text='+encodeURIComponent(text)}
+  const n=w.replace(/\D/g,'');return 'https://wa.me/'+n+'?text='+encodeURIComponent(text)}
+$('#form').addEventListener('submit',e=>{
+  e.preventDefault();
+    const d=DEMOS[enqI],n=$('#fn').value.trim(),dt=$('#fd').value,c=$('#fc').value.trim(),x=$('#fm').value.trim();
+  const L=['Hello '+BRAND+'! 🙏',''];
+  if(d.custom){L.push('I have a *reel / invitation video* that I like and I want a similar digital invitation made.','(I will send the reel here.)')}
+  else{L.push('I would like to enquire about a digital wedding invitation.','','*Design:* '+d.name+' (Design '+String(enqI+1).padStart(2,'0')+')','*Demo:* '+d.url)}
+  L.push('');
+  L.push('*Name:* '+(n||'-'));
+  L.push('*Wedding Date:* '+(dt?new Date(dt+'T00:00').toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}):'-'));
+  L.push('*City:* '+(c||'-'));
+  L.push('*Additional Notes:* '+(x||'-'));
+  L.push('','Please share the price, features and delivery time. Thank you!');
+  M.classList.remove('open');
+  window.open(waLink(L.join('\n')),'_blank','noopener');
+});
+</script>
+</body>
+</html>
